@@ -1,5 +1,9 @@
 # EVE — Wi-Fi tracked robot
 
+[![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)](firmware/eve.ino)
+[![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)](schematics/eve_v2.kicad_pro)
+[![FreeCAD](https://img.shields.io/badge/FreeCAD-CB0D0D?style=for-the-badge&logo=freecad&logoColor=white)](stl/)
+
 EVE is a four-motor tracked robot built around a Seeed Studio XIAO ESP32-S3. It hosts its own Wi-Fi network for browser-based driving and displays animated eyes on a 128 × 64 OLED.
 
 <img src="assets/eve_now.jpeg" alt="EVE tracked robot prototype" width="360">
