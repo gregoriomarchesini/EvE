@@ -1,0 +1,46 @@
+Reference,Value,Original footprint,Prepared footprint,Status
+C1,100 nF,,Capacitor_SMD:C_0805_2012Metric,assigned; verify exact part
+C10,100nF,Capacitor_SMD:C_0805_2012Metric,Capacitor_SMD:C_0805_2012Metric,existing; verify
+C11,22uF,Capacitor_SMD:C_1210_3225Metric,Capacitor_SMD:C_1210_3225Metric,existing; verify
+C12,22uF,Capacitor_SMD:C_1210_3225Metric,Capacitor_SMD:C_1210_3225Metric,existing; verify
+C13,75pF,Capacitor_SMD:C_0805_2012Metric,Capacitor_SMD:C_0805_2012Metric,existing; verify
+C2,100 nF,,Capacitor_SMD:C_0805_2012Metric,assigned; verify exact part
+C3,470µF,,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,assigned; verify exact part
+C4,10µF,,Capacitor_SMD:C_1206_3216Metric,assigned; verify exact part
+C5,100 nF,,Capacitor_SMD:C_0805_2012Metric,assigned; verify exact part
+C6,22uF,Capacitor_SMD:C_1210_3225Metric,Capacitor_SMD:C_1210_3225Metric,existing; verify
+C7,22uF,Capacitor_SMD:C_1210_3225Metric,Capacitor_SMD:C_1210_3225Metric,existing; verify
+C8,22uF,Capacitor_SMD:C_1210_3225Metric,Capacitor_SMD:C_1210_3225Metric,existing; verify
+C9,100nF,Capacitor_SMD:C_0805_2012Metric,Capacitor_SMD:C_0805_2012Metric,existing; verify
+D1,BAT54W,Package_TO_SOT_SMD:SOT-323_SC-70,Package_TO_SOT_SMD:SOT-323_SC-70,existing; verify
+D2,BAT54W,Package_TO_SOT_SMD:SOT-323_SC-70,Package_TO_SOT_SMD:SOT-323_SC-70,existing; verify
+J1,BATTERY_3.7V,,Connector_Wire:SolderWire-0.25sqmm_1x02_P4.2mm_D0.65mm_OD1.7mm,assigned; verify stripped wire fit and polarity
+J2,Conn_01x02,Connector_Wire:SolderWire-0.25sqmm_1x02_P4.2mm_D0.65mm_OD1.7mm,Connector_Wire:SolderWire-0.25sqmm_1x02_P4.2mm_D0.65mm_OD1.7mm,existing; verify
+J3,BATTERY_9V,,Connector_Wire:SolderWire-0.25sqmm_1x02_P4.2mm_D0.65mm_OD1.7mm,assigned; verify wire diameter or header fit
+J4,MOTOR_LR,,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,assigned; verify wire diameter or header fit
+J5,OLED_pin_out,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,existing; verify
+J6,MOTOR_LF,,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,assigned; verify wire diameter or header fit
+J7,MOTOR_RR,,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,assigned; verify wire diameter or header fit
+J8,MOTOR_RF,,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,assigned; verify wire diameter or header fit
+L1,10uH,,EVE:L_Bourns_SRP7050TA,assigned; Bourns SRP7050TA-100M; custom datasheet land pattern
+Q1,AO3401A,Package_TO_SOT_SMD:SOT-23,Package_TO_SOT_SMD:SOT-23,existing; verify
+Q2,AO3400A,Package_TO_SOT_SMD:SOT-23,Package_TO_SOT_SMD:SOT-23,existing; verify
+Q3,AO4407A,C16072:SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,assigned; verify exact part
+Q4,AO3400A,Package_TO_SOT_SMD:SOT-23,Package_TO_SOT_SMD:SOT-23,existing; verify
+R1,1k,,Resistor_SMD:R_0805_2012Metric,assigned; verify exact part
+R10,10k,Resistor_SMD:R_0805_2012Metric,Resistor_SMD:R_0805_2012Metric,existing; verify
+R11,10k,Resistor_SMD:R_0805_2012Metric,Resistor_SMD:R_0805_2012Metric,existing; verify
+R12,100k,Resistor_SMD:R_0805_2012Metric,Resistor_SMD:R_0805_2012Metric,existing; verify
+R13,11k,Resistor_SMD:R_0805_2012Metric,Resistor_SMD:R_0805_2012Metric,existing; verify
+R2,100k,,Resistor_SMD:R_0805_2012Metric,assigned; verify exact part
+R3,10k,,Resistor_SMD:R_0805_2012Metric,assigned; verify exact part
+R4,10k,,Resistor_SMD:R_0805_2012Metric,assigned; verify exact part
+R5,0.33R,Resistor_SMD:R_1206_3216Metric,Resistor_SMD:R_1206_3216Metric,existing; verify
+R6,0.33R,Resistor_SMD:R_1206_3216Metric,Resistor_SMD:R_1206_3216Metric,existing; verify
+R7,0.33R,Resistor_SMD:R_1206_3216Metric,Resistor_SMD:R_1206_3216Metric,existing; verify
+R8,0.33R,Resistor_SMD:R_1206_3216Metric,Resistor_SMD:R_1206_3216Metric,existing; verify
+R9,10k,Resistor_SMD:R_0805_2012Metric,Resistor_SMD:R_0805_2012Metric,existing; verify
+U1,XIAO-ESP32-S3-SMD,New_XIAO_Series_Footprints:XIAO-ESP32-S3-SMD,New_XIAO_Series_Footprints:XIAO-ESP32-S3-SMD,existing; verify
+U3,DRV8847PWP,Package_SO:TSSOP-16-1EP_4.4x5mm_P0.65mm,Package_SO:TSSOP-16-1EP_4.4x5mm_P0.65mm,existing; verify
+U4,DRV8847PWP,Package_SO:TSSOP-16-1EP_4.4x5mm_P0.65mm,Package_SO:TSSOP-16-1EP_4.4x5mm_P0.65mm,existing; verify
+U5,TPS54302DDC,Package_TO_SOT_SMD:SOT-23-6,Package_TO_SOT_SMD:SOT-23-6,existing; verify

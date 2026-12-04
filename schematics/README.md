@@ -1,0 +1,9 @@
+# EVE — ready for footprint import and placement (not manufacturing ready)
+
+Open eve_v2.kicad_pro in KiCad 10, run ERC, open PCB Editor, press F8 (Update PCB from Schematic), review changes and enable removal of obsolete footprints if needed. Import all new footprints and save. Existing PCB is unchanged, with legacy L293D footprints and no board outline or routing. No placement or board size has been invented.
+
+All 45 physical schematic components have assigned footprint fields. J1 and J3 use direct solder wire holes, 0.65 mm drill, 4.2 mm pitch; confirm stripped wire fits, polarity and strain relief. J1 requires the matching MX2.0 pigtail. J4/J6/J7/J8 use standard 2.54 mm male pin headers. L1 is Bourns SRP7050TA-100M, 10 uH, 4 A RMS, 7.5 A saturation. Custom EVE:L_Bourns_SRP7050TA footprint uses datasheet recommended 8.4 mm total pad span, 2.5 mm gap, 3.5 mm height, 2.95 mm pad width, 5.45 mm centers; body nominal 7.3 x 6.6 mm and maximum height 5.0 mm. Source: https://www.bourns.com/docs/Product-Datasheets/SRP7050TA.pdf page 1. No 3D model included.
+
+Other components and all schematic connectivity unchanged from connector preparation. Standard libraries assumed installed. Local libraries are project-relative and included; recovered XIAO footprint and its underside battery pads require verification. Check actual capacitor dimensions/ratings, driver thermal-pad and regulator pin mapping, exact part availability and footprint fit before ordering. C3 footprint assumes 8 mm diameter / 3.5 mm pitch radial electrolytic. Native KiCad CLI unavailable; ERC, F8, DRC, rendering and library resolution not tested. Electrical signoff remains pending: buck stability, motor regenerative overvoltage, battery capability, startup/sleep, charging safety. No manufacturing files generated.
+
+Next: obtain mechanical outline, mounting holes, USB-C/antenna clearances, component height and connector positions from FreeCAD; then place components.

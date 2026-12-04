@@ -1,0 +1,6 @@
+(sym_lib_table
+ (version 7)
+ (lib (name "Seeed_Studio_XIAO_Series") (type "KiCad") (uri "${KIPRJMOD}/Seeed_Studio_XIAO_Series.kicad_sym") (options "") (descr "Recovered from schematic"))
+ (lib (name "AO4407A") (type "KiCad") (uri "${KIPRJMOD}/AO4407A.kicad_sym") (options "") (descr "Recovered from schematic"))
+ (lib (name "EVE") (type "KiCad") (uri "${KIPRJMOD}/EVE.kicad_sym") (options "") (descr "Recovered from schematic"))
+)
